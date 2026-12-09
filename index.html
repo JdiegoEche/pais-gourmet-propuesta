@@ -84,6 +84,20 @@ h3{font-size:clamp(20px,5.6vw,28px);font-weight:800;margin-bottom:8px}
 .darkcard h3{color:var(--or)}
 .darkcard .list li+li{border-top-color:rgba(255,255,255,.15)}
 
+/* Qué incluye compacto */
+.incl{display:grid;gap:12px}
+.mini{padding:16px 18px}
+.mh{display:flex;align-items:center;gap:12px}
+.mh .ic{width:40px;height:40px;margin:0}
+.mh .ic svg{width:20px;height:20px}
+.mh h3{margin:0;font-size:18px}
+.mini .list{margin-top:4px}
+.mini .list li{padding:5px 0 5px 18px;font-size:15px;line-height:1.4}
+.mini .list li::before{top:12px;width:7px;height:7px}
+.darkcard .mh h3{color:var(--or)}
+.why .step{margin-bottom:2px}
+@media(min-width:760px){.incl{grid-template-columns:1fr 1fr}}
+
 /* Cierre */
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .btn{display:inline-flex;align-items:center;min-height:50px;padding:12px 24px;border-radius:40px;background:var(--ink);color:#fff;font:700 15px Montserrat,Arial,sans-serif;text-decoration:none}
@@ -114,7 +128,7 @@ h3{font-size:clamp(20px,5.6vw,28px);font-weight:800;margin-bottom:8px}
     <p class="by">Diego Echeverri · Desarrollador de software</p>
     <p class="hint">Desliza hacia abajo ↓</p>
   </div>
-  <span class="count">01 / 17</span>
+  <span class="count">01 / 10</span>
 </section>
 
 <section class="page" id="ahorro">
@@ -126,7 +140,7 @@ h3{font-size:clamp(20px,5.6vw,28px);font-weight:800;margin-bottom:8px}
     <p class="soft" style="margin-top:20px">Sin pago por el desarrollo y con una mensualidad que solo sube en los meses de evento, País Gourmet puede ahorrar entre un 70&#160;% y 80&#160;% frente a lo que paga hoy.</p>
     <p class="fine">Comparado con unos costos actuales que pueden ser superiores a $20.000.000.</p>
   </div>
-  <span class="count">02 / 17</span>
+  <span class="count">02 / 10</span>
 </section>
 
 <section class="page" id="donde">
@@ -139,7 +153,7 @@ h3{font-size:clamp(20px,5.6vw,28px);font-weight:800;margin-bottom:8px}
       <div class="card blk nueva"><p class="k">Con la nueva web</p><h3>A la medida y hosting moderno</h3><p class="mid">US$50–100</p><p class="soft">al mes · mismo tráfico, páginas más rápidas</p></div>
     </div>
   </div>
-  <span class="count">03 / 17</span>
+  <span class="count">03 / 10</span>
 </section>
 
 <section class="page orange" id="hosting">
@@ -151,7 +165,7 @@ h3{font-size:clamp(20px,5.6vw,28px);font-weight:800;margin-bottom:8px}
     <h3 style="margin-top:22px">Ese ahorro paga el soporte y deja margen</h3>
     <p class="fine">Solo hosting y servidor. Rangos estimados que se confirman con el tráfico real y el proveedor elegido.</p>
   </div>
-  <span class="count">04 / 17</span>
+  <span class="count">04 / 10</span>
 </section>
 
 <section class="page" id="por-que">
@@ -163,135 +177,59 @@ h3{font-size:clamp(20px,5.6vw,28px);font-weight:800;margin-bottom:8px}
     <div class="why"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></div><div><h3>Caché y CDN</h3><p class="soft">Páginas listas, servidas cerca del visitante.</p></div></div>
     <div class="why"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.5-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/></svg></div><div><h3>Hosting a la medida</h3><p class="soft">Se refuerza solo en los días de evento.</p></div></div>
   </div>
-  <span class="count">05 / 17</span>
+  <span class="count">05 / 10</span>
 </section>
 
-<section class="page" id="como-1">
+<section class="page" id="como">
   <div class="inner">
     <span class="pill">Cómo funciona</span>
-    <p class="step">Paso 1 de 3</p>
-    <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg></div>
-    <h2>Construimos su web</h2>
+    <h2>Tres pasos, cero inversión inicial</h2>
     <div class="bar"></div>
-    <p class="soft" style="font-size:19px">Diseño a la medida de la marca, lista en unas 3 semanas.</p>
-    <div class="card" style="margin-top:22px"><p class="k">Desarrollo</p><p class="mid">$0</p></div>
+    <div class="why"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg></div><div><p class="step">Paso 1</p><h3>Construyo su web</h3><p class="soft">Diseño a la medida de la marca, lista en unas 3 semanas. Desarrollo: $0.</p></div></div>
+    <div class="why"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><div><p class="step">Paso 2</p><h3>Pagan solo el plan</h3><p class="soft">Soporte, monitoreo y mejoras con una tarifa fija según el mes.</p></div></div>
+    <div class="why"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><div><p class="step">Paso 3</p><h3>La web mejora cada mes</h3><p class="soft">Datos de visitas, ajustes y una mejora recomendada todos los meses.</p></div></div>
   </div>
-  <span class="count">06 / 17</span>
+  <span class="count">06 / 10</span>
 </section>
 
-<section class="page" id="como-2">
-  <div class="inner">
-    <span class="pill">Cómo funciona</span>
-    <p class="step">Paso 2 de 3</p>
-    <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
-    <h2>Pagan solo el plan</h2>
-    <div class="bar"></div>
-    <p class="soft" style="font-size:19px">Soporte, monitoreo y mejoras con una tarifa fija según el mes.</p>
-  </div>
-  <span class="count">07 / 17</span>
-</section>
-
-<section class="page" id="como-3">
-  <div class="inner">
-    <span class="pill">Cómo funciona</span>
-    <p class="step">Paso 3 de 3</p>
-    <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
-    <h2>La web mejora cada mes</h2>
-    <div class="bar"></div>
-    <p class="soft" style="font-size:19px">Datos de visitas, ajustes y una mejora recomendada todos los meses.</p>
-  </div>
-  <span class="count">08 / 17</span>
-</section>
-
-<section class="page" id="inversion-1">
+<section class="page" id="inversion">
   <div class="inner">
     <span class="pill">Inversión</span>
-    <h2>Mes sin evento</h2>
+    <h2>Una tarifa al ritmo de sus eventos</h2>
     <div class="bar"></div>
-    <div class="card"><p class="k">Tarifa mensual</p><p class="mid">$600.000</p><p class="soft">COP al mes · 4 horas de cambios y mejoras</p></div>
-  </div>
-  <span class="count">09 / 17</span>
-</section>
-
-<section class="page" id="inversion-2">
-  <div class="inner">
-    <span class="pill">Inversión</span>
-    <h2>Mes con evento</h2>
-    <div class="bar"></div>
-    <div class="card orange"><p class="k">Tarifa mensual</p><p class="mid">$1.000.000</p><p class="soft">COP al mes · 4 horas de cambios, más soporte de carga del evento</p></div>
+    <div class="vs">
+      <div class="card"><p class="k">Mes sin evento</p><p class="mid">$600.000</p><p class="soft">COP al mes · 4 horas de cambios y mejoras</p></div>
+      <div class="card orange"><p class="k">Mes con evento</p><p class="mid">$1.000.000</p><p class="soft">COP al mes · 4 horas de cambios, más soporte de carga del evento</p></div>
+    </div>
     <p class="fine">Desarrollo de la web: $0. Hosting y dominio a nombre y pagado por País Gourmet.</p>
   </div>
-  <span class="count">10 / 17</span>
+  <span class="count">07 / 10</span>
 </section>
 
-<section class="page" id="incluye-1">
+<section class="page" id="incluye">
   <div class="inner">
-    <span class="pill">Qué incluye · 1 de 4</span>
-    <div class="card">
-      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div>
-      <h2>Soporte</h2>
-      <ul class="list"><li>4 h de cambios al mes</li><li>WhatsApp y correo</li><li>Respuesta inmediata</li><li>Capacitación al equipo</li></ul>
-    </div>
-  </div>
-  <span class="count">11 / 17</span>
-</section>
-
-<section class="page" id="incluye-2">
-  <div class="inner">
-    <span class="pill">Qué incluye · 2 de 4</span>
-    <div class="card">
-      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div>
-      <h2>Monitoreo</h2>
-      <ul class="list"><li>Revisión constante</li><li>Alerta si la web cae</li><li>Copias de seguridad diarias</li><li>SSL y seguridad al día</li></ul>
-    </div>
-  </div>
-  <span class="count">12 / 17</span>
-</section>
-
-<section class="page" id="incluye-3">
-  <div class="inner">
-    <span class="pill">Qué incluye · 3 de 4</span>
-    <div class="card">
-      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
-      <h2>Mejoras</h2>
-      <ul class="list"><li>Informe mensual de visitas</li><li>Una mejora recomendada al mes</li><li>SEO técnico continuo</li><li>Velocidad y enlaces revisados</li></ul>
-    </div>
-  </div>
-  <span class="count">13 / 17</span>
-</section>
-
-<section class="page" id="incluye-4">
-  <div class="inner">
-    <span class="pill">Qué incluye · 4 de 4</span>
-    <div class="card darkcard">
-      <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg></div>
-      <h2 style="color:var(--or)">Mes de evento</h2>
-      <ul class="list"><li>Capacitación para carga de información</li><li>Respuesta inmediata, también fines de semana</li><li>Galería post-evento</li><li>Informe del evento</li></ul>
-    </div>
-  </div>
-  <span class="count">14 / 17</span>
-</section>
-
-<section class="page" id="condiciones-1">
-  <div class="inner">
-    <span class="pill">Condiciones · 1 de 2</span>
-    <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-    <h2>12 meses</h2>
+    <span class="pill">Qué incluye</span>
+    <h2>Todo lo que cubre el plan</h2>
     <div class="bar"></div>
-    <p class="soft" style="font-size:19px">De permanencia mínima, con renovación anual.</p>
+    <div class="incl">
+      <div class="card mini"><div class="mh"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div><h3>Soporte</h3></div><ul class="list"><li>4 h de cambios al mes</li><li>WhatsApp y correo</li><li>Respuesta inmediata</li><li>Capacitación al equipo</li></ul></div>
+      <div class="card mini"><div class="mh"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div><h3>Monitoreo</h3></div><ul class="list"><li>Revisión constante</li><li>Alerta si la web cae</li><li>Copias de seguridad diarias</li><li>SSL y seguridad al día</li></ul></div>
+      <div class="card mini"><div class="mh"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Mejoras</h3></div><ul class="list"><li>Informe mensual de visitas</li><li>Una mejora recomendada al mes</li><li>SEO técnico continuo</li><li>Velocidad y enlaces revisados</li></ul></div>
+      <div class="card mini darkcard"><div class="mh"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg></div><h3>Mes de evento</h3></div><ul class="list"><li>Capacitación para carga de información</li><li>Respuesta inmediata, también fines de semana</li><li>Galería post-evento</li><li>Informe del evento</li></ul></div>
+    </div>
   </div>
-  <span class="count">15 / 17</span>
+  <span class="count">08 / 10</span>
 </section>
 
-<section class="page" id="condiciones-2">
+<section class="page" id="condiciones">
   <div class="inner">
-    <span class="pill">Condiciones · 2 de 2</span>
-    <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></div>
-    <h2>Sin sorpresas</h2>
+    <span class="pill">Condiciones</span>
+    <h2>Claro desde el inicio</h2>
     <div class="bar"></div>
-    <p class="soft" style="font-size:19px">Horas extra a $60.000 COP la hora, siempre con aprobación previa.</p>
+    <div class="why"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h3>12 meses</h3><p class="soft">De permanencia mínima, con renovación anual.</p></div></div>
+    <div class="why"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></div><div><h3>Sin sorpresas</h3><p class="soft">Horas extra a $60.000 COP la hora, siempre con aprobación previa.</p></div></div>
   </div>
-  <span class="count">16 / 17</span>
+  <span class="count">09 / 10</span>
 </section>
 
 <section class="page orange" id="siguiente-paso">
@@ -305,7 +243,7 @@ h3{font-size:clamp(20px,5.6vw,28px);font-weight:800;margin-bottom:8px}
       <a class="btn alt" href="tel:+573195523901">Llamar</a>
     </div>
   </div>
-  <span class="count">17 / 17</span>
+  <span class="count">10 / 10</span>
 </section>
 
 </main>
